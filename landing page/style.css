@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #eef2ff, #ffffff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Side blue shapes */
+.side {
+    position: fixed;
+    width: 120px;
+    height: 100%;
+    background: linear-gradient(180deg, #2563eb, #1e3a8a);
+    z-index: 0;
+}
+
+.left {
+    left: 0;
+    clip-path: polygon(0 0, 100% 0, 70% 100%, 0% 100%);
+}
+
+.right {
+    right: 0;
+    clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Main card */
+.container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    padding: 50px 40px;
+    border-radius: 16px;
+    width: 700px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h3 {
+    color: #6b7280;
+    letter-spacing: 3px;
+}
+
+h3 span {
+    background: #2563eb;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 6px;
+}
+
+h1 {
+    text-decoration: underline;
+    margin-top: 10px;
+    color: #111827;
+}
+
+p {
+    margin: 20px auto;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+/* Button */
+.demo {
+    margin-top: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.btn {
+    margin-left: 20px;
+    padding: 12px 28px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1e40af;
+    transform: scale(1.05);
+}
